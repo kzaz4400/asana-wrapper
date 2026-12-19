@@ -42,7 +42,7 @@ class Webhook
      * @throws ConnectionException
      * @return array|false
      */
-    public function getWebhooks(string $workspace_id = null, string $resource_id = null): false|array
+    public function getWebhooks(?string $workspace_id = null, ?string $resource_id = null): false|array
     {
         $query = [
             'workspace' => $this->client->workspace['gid'] ?? $workspace_id,
